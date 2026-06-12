@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "montte-design-system-mqb7x8gw",
+  "title": "Montte Design System",
+  "version": "0.1.0",
+  "description": "> Canonical rules document. Workspace title: *linear like, good design Design System*. > Inspected source evidence (GitHub `Montte-erp/montte-nx` + local code + uploaded brand docs) > proves the real product name is **Mo",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

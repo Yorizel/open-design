@@ -1,0 +1,54 @@
+{
+  "candidateId": "02ae9de2-4b81-4a45-9330-f092238122e9",
+  "projectId": "ds-linear-like-good-design-design-system",
+  "runId": "10af276e-2244-446e-8706-9654bdb4c8bf",
+  "conversationId": "73e7e166-eafa-4820-aa3e-e1e63973ade0",
+  "provenance": {
+    "summary": "Detected from DESIGN.md, README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md, context/github/Montte-erp-montte-nx.md after a successful run.",
+    "detectedAt": 1781285674936
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "DESIGN.md",
+      "label": "DESIGN.md",
+      "size": 13243,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 6264,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 3856,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 3201,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 11727,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/github/Montte-erp-montte-nx.md",
+      "label": "context/github/Montte-erp-montte-nx.md",
+      "size": 43902,
+      "copied": true
+    }
+  ]
+}
